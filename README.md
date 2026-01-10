@@ -2,6 +2,10 @@
 
 一个面向 VirtFusion 面板 API 的 Go SDK（基于 `Client` + 服务分组的调用方式）。
 
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=DuckyProject/virtfusion-go-sdk&type=date&legend=top-left)](https://www.star-history.com/#DuckyProject/virtfusion-go-sdk&type=date&legend=top-left)
+
 ## 安装
 
 Go 版本要求：`go1.24` 及以上。
